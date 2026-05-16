@@ -1,0 +1,9 @@
+{
+  "name": "Epicenter",
+  "short_name": "Epicenter",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "description": "Timestamped watch-room comments and manual sync for streaming moments."
+}

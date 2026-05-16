@@ -1,0 +1,23 @@
+{
+  "name": "epicenter-launch-pack",
+  "version": "1.0.0",
+  "description": "Epicenter MVP: real-time timestamped watch-room comments and manual sync for streaming/video watch parties.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "watch-party",
+    "timestamped-comments",
+    "second-screen",
+    "streaming",
+    "chat"
+  ],
+  "author": "Aaron Hughes + ChatGPT",
+  "license": "MIT"
+}

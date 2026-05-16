@@ -1,0 +1,119 @@
+{
+  "rooms": {
+    "4ACD343A": {
+      "id": "4ACD343A",
+      "title": "First Epicenter Test",
+      "hostName": "Host",
+      "mediaUrl": "",
+      "mediaKind": "manual",
+      "description": "",
+      "createdAt": "2026-05-16T13:16:10.093Z",
+      "state": {
+        "currentTime": 0,
+        "isPlaying": false,
+        "lastUpdatedAt": 1778937370093,
+        "lastUpdatedBy": "system"
+      },
+      "comments": [
+        {
+          "id": "4ead473954dca1ab",
+          "roomId": "4ACD343A",
+          "userName": "Host",
+          "text": "First Comment on Epicenter",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:18:06.188Z"
+        },
+        {
+          "id": "7b507d6c0568c366",
+          "roomId": "4ACD343A",
+          "userName": "Host",
+          "text": "First Comment on Epicenter",
+          "timestamp": 0,
+          "spoiler": true,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:18:52.114Z"
+        },
+        {
+          "id": "5614e1d74df0fca1",
+          "roomId": "4ACD343A",
+          "userName": "Host",
+          "text": "First Epicenter test",
+          "timestamp": 0,
+          "spoiler": true,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:20:52.826Z"
+        },
+        {
+          "id": "eb8d008b983424c3",
+          "roomId": "4ACD343A",
+          "userName": "Host",
+          "text": "First Epicenter comment",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:27:25.451Z"
+        },
+        {
+          "id": "66e94aa56df28ec0",
+          "roomId": "4ACD343A",
+          "userName": "Host",
+          "text": "First Epicenter Comment",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:35:30.693Z"
+        }
+      ]
+    },
+    "04E149F5": {
+      "id": "04E149F5",
+      "title": "Patch test",
+      "hostName": "Host",
+      "mediaUrl": "",
+      "mediaKind": "manual",
+      "description": "",
+      "createdAt": "2026-05-16T13:47:32.269Z",
+      "state": {
+        "currentTime": 0,
+        "isPlaying": false,
+        "lastUpdatedAt": 1778939977552,
+        "lastUpdatedBy": "Host"
+      },
+      "comments": [
+        {
+          "id": "34270ba8056f61af",
+          "roomId": "04E149F5",
+          "userName": "Host",
+          "text": "Patch Test Commnet",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:48:57.047Z"
+        },
+        {
+          "id": "43c05405dbb689fc",
+          "roomId": "04E149F5",
+          "userName": "Host",
+          "text": "Epi 1",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:54:27.532Z"
+        },
+        {
+          "id": "939b36ed252d0f36",
+          "roomId": "04E149F5",
+          "userName": "Host",
+          "text": "156",
+          "timestamp": 0,
+          "spoiler": false,
+          "emoji": "",
+          "createdAt": "2026-05-16T13:58:52.330Z"
+        }
+      ]
+    }
+  },
+  "createdAt": "2026-05-16T13:01:47.916Z"
+}
